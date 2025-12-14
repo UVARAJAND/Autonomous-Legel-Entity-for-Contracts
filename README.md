@@ -22,7 +22,7 @@
 - This repository presents a solution for **automated legal document processing**, focusing on contract drafting, clause refinement, risk assessment, and compliance validation.
 - It leverages **Agentic AI**, **NLP**, and **Explainable AI (XAI)** to streamline contract workflows, enhance transparency, and minimize legal and financial risks.
  ### INTRODUCING ALEC
-  - `ALEC` - **Autonomous Legal Entity for Contracts** is a solution to the problem of manual, time-consuming, and error-prone legal document analysis and contract drafting in today’s legal industry.
+  - `ALEC` - **Autonomous Legal Entity for Contracts** is a solution to the problem of manual, time-consuming, and error-prone legal document analysis and contract drafting in today’s legal industry
   - A unified platform that integrates contract risk analysis, contract summarization, template-based contract drafting, company background analysis, and autonomous contract generation — all in one system.
 
 ----
