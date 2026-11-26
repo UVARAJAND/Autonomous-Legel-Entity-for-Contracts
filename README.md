@@ -1,7 +1,5 @@
 # Legal-Document-Analysis
 
-#### Solution by **CODE BLENDERS**
-
 ## Table of contents
 
 - [Overview](#overview)
